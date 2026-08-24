@@ -1,4 +1,3 @@
-# alura03
 .cabecalho { 
   display: flex; 
   justify-content: space-between; 
